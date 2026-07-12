@@ -43,6 +43,6 @@ The levels are visible chapter transitions, but they accumulate as one argument 
 
 ## Format rhythm
 
-Provocation -> reaction -> reversal -> reported prose -> fact split -> visual backstage -> analogy -> historical sequence -> return to character -> closure.
+Editorial promise -> provocation -> reaction -> reversal -> reported prose -> fact split -> visual backstage -> analogy -> historical sequence -> return to character -> sources and credits -> closure.
 
 The canonical reader artifact is `issue.html`; this document is its source map, not a Marp source.

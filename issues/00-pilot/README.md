@@ -14,6 +14,7 @@ Responsive web issue built and browser-validated; reader testing not started.
 - Breach pair: Trust and convenience / labor, uncertainty, and decay.
 - Intended reading time: 18–25 minutes.
 - Release format: Responsive, finite HTML issue with one restrained framing interaction.
+- Reader framing: A short Vector proposition before the story; source portals, masthead, AI disclosure, and correspondence before the hard ending.
 - Canonical files: `issue.html`, `issue.css`, `issue.js`, and the editorial map in `issue.md`.
 - Archive: reported Marp edition in `issue-reported-marp.*`; structural prototype in `issue-v1.md`.
 
