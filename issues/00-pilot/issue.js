@@ -45,6 +45,51 @@
     lensSections.forEach((section) => lensObserver.observe(section));
   }
 
+  const previousButton = document.querySelector('[data-issue-prev]');
+  const nextButton = document.querySelector('[data-issue-next]');
+  const issueStops = [
+    document.querySelector('.hero'),
+    document.querySelector('#claim'),
+    document.querySelector('#surface'),
+    document.querySelector('#backstage'),
+    document.querySelector('#system'),
+    document.querySelector('.ending')
+  ].filter(Boolean);
+
+  const currentStopIndex = () => {
+    const marker = window.scrollY + (window.innerHeight * 0.35);
+    let current = 0;
+    issueStops.forEach((stop, index) => {
+      if (stop.offsetTop <= marker) current = index;
+    });
+    return current;
+  };
+
+  const updateIssueControls = () => {
+    const current = currentStopIndex();
+    if (previousButton) previousButton.disabled = current === 0;
+    if (nextButton) nextButton.disabled = current === issueStops.length - 1;
+  };
+
+  const goToIssueStop = (direction) => {
+    const targetIndex = Math.max(0, Math.min(issueStops.length - 1, currentStopIndex() + direction));
+    issueStops[targetIndex].scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+  };
+
+  previousButton?.addEventListener('click', () => goToIssueStop(-1));
+  nextButton?.addEventListener('click', () => goToIssueStop(1));
+  addEventListener('scroll', updateIssueControls, { passive: true });
+  addEventListener('resize', updateIssueControls);
+  addEventListener('keydown', (event) => {
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement || event.target instanceof HTMLSelectElement) return;
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      goToIssueStop(event.key === 'ArrowRight' ? 1 : -1);
+    }
+  });
+  updateIssueControls();
+
   const demo = document.querySelector('[data-balance-demo]');
   if (!demo) return;
 
