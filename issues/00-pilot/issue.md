@@ -28,7 +28,7 @@ The levels are visible chapter transitions, but they accumulate as one argument 
 2. **Moral certainty:** The reader is invited to call him a fraud and blame him for higher prices.
 3. **Destabilizing fact:** The retailer may rationally tolerate a bad transaction inside a profitable account or population.
 4. **Surface:** Free returns remove doubt; apparent abuse can expose uncertainty created by the sales channel.
-5. **Backstage:** The object loses primacy to acquisition, membership, data, future purchases, and reverse-logistics optimization.
+5. **Backstage:** The object loses primacy to acquisition, membership, curated assortment, supplier access, future purchases, and reverse-logistics optimization.
 6. **Migration:** Return window becomes trial, subscription, platform balance, freemium, and gacha.
 7. **System:** Retail begins to resemble a private welfare state with pooled risk, entitlements, eligibility, and abuse enforcement.
 8. **Limit of analogy:** Public welfare is justified through citizenship; consumer welfare is revocable and justified by predicted profitability.
@@ -39,7 +39,7 @@ The levels are visible chapter transitions, but they accumulate as one argument 
 
 - **Evidence:** return-policy field experiment, named customer account, official policies, Costco financial reporting, returnless-refund reporting, and retail history.
 - **Editorial interpretation:** the private-welfare analogy and the proposed structural lineage from returns into digital subscription and freemium models.
-- **Not claimed:** that returns historically caused freemium or gacha, or that every high-return customer is profitable.
+- **Not claimed:** that returns historically caused freemium or gacha, that every high-return customer is profitable, or that Costco universally passes consumer-return costs to vendors.
 
 ## Format rhythm
 
