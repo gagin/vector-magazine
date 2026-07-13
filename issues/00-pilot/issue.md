@@ -27,19 +27,21 @@ The levels are visible chapter transitions, but they accumulate as one argument 
 1. **Scandalous claim:** A fictional character says he gets a new laptop every 90 days for free.
 2. **Moral certainty:** The reader is invited to call him a fraud and blame him for higher prices.
 3. **Destabilizing fact:** The retailer may rationally tolerate a bad transaction inside a profitable account or population.
-4. **Surface:** Free returns remove doubt; apparent abuse can expose uncertainty created by the sales channel.
-5. **Backstage:** The object loses primacy to acquisition, membership, curated assortment, supplier access, future purchases, and reverse-logistics optimization.
-6. **Migration:** Return window becomes trial, subscription, platform balance, freemium, and gacha.
-7. **System:** Retail begins to resemble a private welfare state with pooled risk, entitlements, eligibility, and abuse enforcement.
-8. **Limit of analogy:** Public welfare is justified through citizenship; consumer welfare is revocable and justified by predicted profitability.
-9. **Return to character:** The laptop user is no longer simply a cheat. He is a measured category the system may tolerate or exclude.
-10. **Hard ending:** The laptop was never free; its cost was moved out of view.
+4. **Surface / breadth:** The laptop gives way to shoes, bracketing, opened beauty products, wardrobing and substitution fraud. One interface processes radically different kinds of uncertainty and misconduct.
+5. **Backstage / disposition:** The refund and the object separate. Authentication, grading and residual-value calculation route the product toward restock, open box, refurbishment, vendor, liquidation, material recovery or destruction.
+6. **The second buyer:** Open box and certified refurbishment expose the recovery system as a new consumer proposition. The meaningful product is the inspection standard, warranty and return right, not the label.
+7. **Backstage / ecosystem:** The object loses primacy to acquisition, membership, curated assortment, supplier access, future purchases, and reverse-logistics optimization.
+8. **Subscription mutation:** Retail and subscriptions address uncertainty with related mechanisms, but change the default and beneficiary one step at a time: return/trial, bracketing/bundle, unused right/unused subscription, transaction/account, product recovery/customer win-back.
+9. **System:** Retail begins to resemble a private welfare state with pooled risk, entitlements, eligibility, and abuse enforcement.
+10. **Limit of analogy:** Public welfare is justified through citizenship; consumer welfare is revocable and justified by predicted profitability.
+11. **Return to character:** The laptop user is no longer simply a cheat. He is a measured category the system may tolerate or exclude.
+12. **Hard ending:** The laptop was never free; its cost was moved out of view.
 
 ## Epistemic status
 
-- **Evidence:** return-policy field experiment, named customer account, official policies, Costco financial reporting, returnless-refund reporting, and retail history.
-- **Editorial interpretation:** the private-welfare analogy and the proposed structural lineage from returns into digital subscription and freemium models.
-- **Not claimed:** that returns historically caused freemium or gacha, that every high-return customer is profitable, or that Costco universally passes consumer-return costs to vendors.
+- **Evidence:** U.S. return-rate estimates by sales value, footwear research, return-policy field experiment, named customer account, official policies, reported disposition practices, certified-refurbishment standards, Costco financial reporting, subscription research, and retail history.
+- **Editorial interpretation:** the private-welfare analogy and the proposed structural continuity from physical return mechanisms into subscription account mechanisms.
+- **Not claimed:** that return estimates are unit counts; that one universal disposition rate applies across categories; that returns historically caused subscriptions; that every high-return customer is profitable; or that Costco universally passes consumer-return costs to vendors.
 
 ## Format rhythm
 

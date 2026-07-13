@@ -52,6 +52,9 @@
     document.querySelector('#claim'),
     document.querySelector('#surface'),
     document.querySelector('#backstage'),
+    document.querySelector('#afterlife'),
+    document.querySelector('#costco'),
+    document.querySelector('#mutation'),
     document.querySelector('#system'),
     document.querySelector('.ending')
   ].filter(Boolean);
