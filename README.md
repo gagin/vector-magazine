@@ -23,6 +23,8 @@ demonstrates a need for reusable infrastructure.
 - `docs/pilot-plan.md` - plan for the first interactive issue.
 - `docs/validation.md` - questions, measures, and decision criteria.
 - `issues/00-pilot/README.md` - working area for the pilot issue.
+- `issues/02-the-stolen-context/README.md` - source and durable design record
+  for Vector № 2, *The Stolen Context*.
 
 ## Current phase
 
@@ -40,4 +42,3 @@ Choose one pilot topic:
 The topic is material for testing the form. The primary research result is
 whether the issue feels meaningfully different from a website, essay, PDF, or
 newsletter.
-
