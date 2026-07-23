@@ -15,6 +15,8 @@ bootstrap process, then confirm `whoami` before writing project notes.
 - [Pilot plan](docs/pilot-plan.md)
 - [Validation](docs/validation.md)
 - [Pilot issue workspace](issues/00-pilot/README.md)
+- [Vector № 2: The Stolen Context](issues/02-the-stolen-context/README.md)
+- [Screen-native vignette design standard](issues/02-the-stolen-context/docs/design-standard.md)
 
 ## Historical context
 
@@ -34,4 +36,3 @@ The original concept included:
 
 Physical artifacts, scarcity, and a full season are later hypotheses. They are
 not requirements for the first pilot.
-
